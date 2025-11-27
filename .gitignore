@@ -1,0 +1,10 @@
+finetuned_model/
+fastapi_model/finetuned_model/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.zip
+*.dll
+*.lib
+venv/

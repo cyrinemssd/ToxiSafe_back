@@ -1,0 +1,93 @@
+[
+    {
+      "nom": "TNT",
+      "reference": "TNT-100",
+      "pictogrammes": "Explosif"
+    },
+    {
+      "nom": "Ammonitrate",
+      "reference": "AN-50",
+      "pictogrammes": "Explosif"
+    },
+    {
+      "nom": "Acétone",
+      "reference": "C3H6O-99",
+      "pictogrammes": "Inflammable"
+    },
+    {
+      "nom": "Éthanol",
+      "reference": "C2H5OH-96",
+      "pictogrammes": "Inflammable"
+    },
+    {
+      "nom": "Peroxyde d’hydrogène concentré",
+      "reference": "H2O2-35",
+      "pictogrammes": "Comburant"
+    },
+    {
+      "nom": "Nitrate de potassium",
+      "reference": "KNO3-99",
+      "pictogrammes": "Comburant"
+    },
+    {
+      "nom": "Gaz de bouteille (O2)",
+      "reference": "O2-B",
+      "pictogrammes": "Gaz sous pression"
+    },
+    {
+      "nom": "Dioxyde de carbone liquide",
+      "reference": "CO2-L",
+      "pictogrammes": "Gaz sous pression"
+    },
+    {
+      "nom": "Acide chlorhydrique",
+      "reference": "HCl-37",
+      "pictogrammes": "Corrosif"
+    },
+    {
+      "nom": "Soude caustique",
+      "reference": "NaOH-50",
+      "pictogrammes": "Corrosif"
+    },
+    {
+      "nom": "Cyanure de sodium",
+      "reference": "NaCN-99",
+      "pictogrammes": "Toxicité aigue"
+    },
+    {
+      "nom": "Arsenic",
+      "reference": "As-99",
+      "pictogrammes": "Toxicité aigue"
+    },
+    {
+      "nom": "Ammoniac",
+      "reference": "NH3-25",
+      "pictogrammes": "Nocif ou irritant"
+    },
+    {
+      "nom": "Acétone",
+      "reference": "C3H6O-99",
+      "pictogrammes": "Nocif ou irritant"
+    },
+    {
+      "nom": "Benzène",
+      "reference": "C6H6-99",
+      "pictogrammes": "Danger pour la santé"
+    },
+    {
+      "nom": "Formaldéhyde",
+      "reference": "CH2O-37",
+      "pictogrammes": "Danger pour la santé"
+    },
+    {
+      "nom": "Mercure",
+      "reference": "Hg-100",
+      "pictogrammes": "Danger pour l'environnement"
+    },
+    {
+      "nom": "Pesticide organophosphoré",
+      "reference": "OP-50",
+      "pictogrammes": "Danger pour l'environnement"
+    }
+  ]
+  
