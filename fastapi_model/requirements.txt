@@ -1,6 +1,13 @@
 fastapi
 uvicorn
-celery
-redis
+pillow
+sqlalchemy
+fpdf
+python-multipart
+python-dotenv
+openai
+twilio
+bcrypt
 transformers
-torch
+sentencepiece
+ultralytics
